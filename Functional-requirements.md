@@ -1,6 +1,6 @@
 System must keep user’s and hotel’s data in sqlite database, provide an interface to select hotel, to book a selected hotel room, to accept selection. Also it must provide interface to select transport and rode to hotel. System must include opportunity to register and log in.
 ## Use Case diagrams
-![](doc/diagrams/Use Case diagrams/Diagram of login Use Case diagram.png)
+![](https://github.com/tp2020/labrabota10gruppa1-dvd/blob/master/doc/diagrams/Use%20Case%20diagrams/Diagram%20of%20login%20Use%20Case%20diagram.png)
 
 ## Scenarios:
 ### Scenario of login the system:
