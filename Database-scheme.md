@@ -1,1 +1,1 @@
-![](https://github.com/tp2020/labrabota10gruppa1-dvd/blob/master/doc/database%20scheme/Reservation_system-2020-05-14_18%253A48.png)
+![](https://github.com/tp2020/labrabota10gruppa1-dvd/blob/master/doc/database%20scheme/2020-05-16%2000.21.41.jpg)
