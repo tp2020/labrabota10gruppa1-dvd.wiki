@@ -1,1 +1,1 @@
-Here presentation of the project must recentry uppear.
+Project presentation:
